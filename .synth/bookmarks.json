@@ -1,0 +1,47 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "apc-bulbine-bulbosa",
+      "url": "https://id.biodiversity.org.au/taxon/apni/51737827",
+      "kind": "page",
+      "title": "APC/APNI taxon concept - Bulbine bulbosa"
+    },
+    {
+      "id": "gbif-bulbine-bulbosa",
+      "url": "https://www.gbif.org/species/5304957",
+      "kind": "page",
+      "title": "GBIF - Bulbine bulbosa (R.Br.) Haw."
+    },
+    {
+      "id": "ala-bulbine-bulbosa",
+      "url": "https://bie.ala.org.au/search?q=Bulbine+bulbosa",
+      "kind": "page",
+      "title": "ALA species page search - Bulbine bulbosa"
+    },
+    {
+      "id": "vicflora-bulbine-bulbosa",
+      "url": "https://vicflora.rbg.vic.gov.au/flora/search?q=Bulbine+bulbosa",
+      "kind": "page",
+      "title": "VicFlora - Bulbine bulbosa"
+    },
+    {
+      "id": "plantnet-bulbine-bulbosa",
+      "url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Bulbine+bulbosa",
+      "kind": "page",
+      "title": "PlantNET (NSW Flora) - Bulbine bulbosa"
+    },
+    {
+      "id": "austraits-bulbine-bulbosa",
+      "url": "https://austraits.org/",
+      "kind": "page",
+      "title": "AusTraits plant trait database (height, leaf, seed traits)"
+    },
+    {
+      "id": "ala-occurrences-bulbine-bulbosa",
+      "url": "https://api.ala.org.au/occurrences/occurrences/search?q=taxon_name:%22Bulbine%20bulbosa%22&pageSize=0&facets=stateProvince",
+      "kind": "rest",
+      "title": "ALA occurrence facets by state"
+    }
+  ]
+}
