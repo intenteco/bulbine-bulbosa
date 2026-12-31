@@ -6,7 +6,7 @@
 @prefix member: <urn:qualia:member:bulbine-bulbosa:> .
 
 qualia:bulbine_bulbosa a dcat:Dataset ;
-    owl:sameAs <did:q42:taxon:bulbine_bulbosa> , <did:q42:taxon:bulbine-bulbosa> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:bulbine_bulbosa> , <did:q42:taxon:bulbine-bulbosa> ;
     dct:title "Bulbine bulbosa (R.Br.) Haw. (Bulbine Lily) Hypermedia Dataset"@en ;
     dct:publisher <https://github.com/intenteco> ;
     dct:license <https://spdx.org/licenses/CC-BY-4.0.html> ;

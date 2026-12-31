@@ -16,7 +16,7 @@
 @prefix organ: <urn:qualia:taxon:bulbine_bulbosa:organ:> .
 
 qualia:bulbine_bulbosa a dwc:Taxon ;
-    owl:sameAs <did:q42:taxon:bulbine_bulbosa> , <did:q42:taxon:bulbine-bulbosa> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:bulbine_bulbosa> , <did:q42:taxon:bulbine-bulbosa> ;
     rdfs:label "Bulbine Lily"@en , "Bulbine bulbosa (R.Br.) Haw."@la ;
     dwc:kingdom "Plantae" ;
     dwc:scientificName "Bulbine bulbosa (R.Br.) Haw." ;
@@ -31,7 +31,7 @@ qualia:bulbine_bulbosa a dwc:Taxon ;
     q42:morphologyStatus "registry-estimate-unverified" ;
     dwc:taxonConceptID <https://id.biodiversity.org.au/taxon/apni/51737827> ;
     q42:alaMatch "Bulbine bulbosa [species/exactMatch/None]" ;
-    owl:sameAs <https://www.gbif.org/species/5304957> ;
+    qualia:hasQualifiedIdentifier <https://www.gbif.org/species/5304957> ;
     q42:alaOccurrenceRecords "14483"^^xsd:integer ;
     q42:alaOccurrenceRecordsIn [ q42:stateProvince "New South Wales" ; q42:count "4454"^^xsd:integer ] ;
     q42:alaOccurrenceRecordsIn [ q42:stateProvince "Victoria" ; q42:count "5438"^^xsd:integer ] ;

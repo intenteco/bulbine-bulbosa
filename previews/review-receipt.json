@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 156824,
-    "path": "\\\\?\\C:\\github\\synth\\target-prod\\runs\\bulbine-bulbosa-16g-20261120-230331-882-8eefcb\\bulbine-bulbosa.10d",
+    "path": "\\/?/<workspace>/synth\\target-prod\\runs\\bulbine-bulbosa-16g-20261120-230331-882-8eefcb\\bulbine-bulbosa.10d",
     "sha256": "522cde70f2c17c515a85bc14af406b7c426d94f4511301ac3ff36561766394c5"
   },
   "textures": {
