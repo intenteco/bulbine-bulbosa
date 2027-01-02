@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 551744,
-    "path": "\\\\?\\C:\\github\\eco-intent\\bulbine-bulbosa\\dist\\bulbine-bulbosa-pbr.10d",
+    "path": "bulbine-bulbosa/dist/bulbine-bulbosa-pbr.10d",
     "sha256": "463139935f1c656a45cf3e1ddc98b497df0b302accfd4f3d666902e53efd5d55"
   },
   "textures": {
     "asset_key": "outputs/bulbine-bulbosa-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\bulbine-bulbosa\\dist\\bulbine-bulbosa.hmc",
+    "hmc_path": "bulbine-bulbosa/dist/bulbine-bulbosa.hmc",
     "hmc_sha256": "9b022c82e6fc78c3645329f7b8fc0c4e8a02b56194c4f02865d868f892951190",
     "requested": 0,
     "resident": 0
